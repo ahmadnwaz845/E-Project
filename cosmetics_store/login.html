@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | AuraGlam Cosmetics &amp; Imitation Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar text-center">
+    <div class="container">
+      <span>AuraGlam &bull; Cosmetics &amp; Imitation Jewelry Store</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar (Login & Register Only) -->
+  <nav class="navbar navbar-expand-lg site-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="login.html">Aura<span>Glam</span></a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2" style="color: var(--color-rose-gold-dark);"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Welcome Back</h1>
+      <p class="text-muted small mb-0">Sign in to your AuraGlam account</p>
+    </div>
+  </section>
+
+  <!-- Login Card -->
+  <section class="section-padding section-soft-bg">
+    <div class="container">
+      <div class="row g-4 align-items-stretch justify-content-center">
+        <div class="col-lg-5 d-none d-lg-block">
+          <div class="auth-side-panel">
+            <span class="small text-uppercase mb-2" style="letter-spacing: 1px; opacity: 0.9;">AuraGlam Boutique</span>
+            <h2 class="mb-3 fw-bold">Sign in to Your Beauty &amp; Sparkle Account</h2>
+            <p class="small mb-4" style="opacity: 0.92;">
+              Access your cosmetics and imitation jewelry account with a clean, responsive login experience ready for PHP backend integration.
+            </p>
+            <ul class="list-unstyled small mb-0">
+              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Faster order checkout</li>
+              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Manage delivery address &amp; phone</li>
+              <li><i class="bi bi-check2-circle me-2"></i> Exclusive festive updates</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-8 col-lg-6">
+          <div class="form-card h-100">
+            <h3 class="fw-bold mb-1">Customer Login</h3>
+            <p class="text-muted small mb-4">Enter your registered email address and password below.</p>
+
+            <!-- Alert Message Area -->
+            <div id="loginAlert" class="d-none" role="alert"></div>
+
+            <!-- PHP-Ready Login Form (action="login.php" method="POST") -->
+            <form id="loginForm" name="loginForm" action="login.php" method="POST" novalidate>
+              <div class="mb-3">
+                <label for="loginEmail" class="form-label">Email Address <span class="required-star">*</span></label>
+                <input type="email" class="form-control" id="loginEmail" name="email" placeholder="e.g. ayesha@example.com" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="loginPassword" class="form-label">Password <span class="required-star">*</span></label>
+                <div class="input-group">
+                  <input type="password" class="form-control" id="loginPassword" name="password" placeholder="Enter your password" required>
+                  <button class="btn password-toggle-btn" type="button" data-toggle-password="loginPassword" aria-label="Show or hide password">
+                    <i class="bi bi-eye"></i>
+                  </button>
+                  <div class="invalid-feedback">Password must be at least 6 characters long.</div>
+                </div>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="rememberMe" name="remember_me" value="1">
+                  <label class="form-check-label small" for="rememberMe">Remember me</label>
+                </div>
+                <a href="#" id="forgotPasswordLink" class="small fw-medium">Forgot password?</a>
+              </div>
+
+              <button type="submit" class="btn btn-rose w-100 mb-3">
+                <i class="bi bi-box-arrow-in-right me-1"></i> Login
+              </button>
+
+              <p class="text-center small text-muted mb-0">
+                Don't have an account? <a href="register.html" class="fw-semibold">Register here</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer py-4">
+    <div class="container text-center small text-muted">
+      <span>&copy; 2026 AuraGlam &mdash; Aptech Scheme 33 E-Project (Member 2: Frontend Design)</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
